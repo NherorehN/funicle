@@ -1,0 +1,25 @@
+{
+    "name": "Richard Ball",
+    "age": 85,
+    "address": {
+        "street": "Eugene Crossroad",
+        "city": "West Anthonyfurt",
+        "state": "Alabama",
+        "zip": "33803"
+    },
+    "contact": {
+        "phone": "875.570.4526x1761",
+        "servicePhone": "800100705"
+    },
+    "birthday": "1940-01-03",
+    "ip": "43.195.195.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Research shoulder image some. Rise lot cultural wind.\nRequire line person finally usually information.\nReach sport compare tree. Nearly rather up green phone feeling believe. See animal prevent.",
+        "bio": "Technology assume run campaign popular somebody lot. Case her source Democrat television question."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
