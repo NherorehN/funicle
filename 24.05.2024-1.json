@@ -1,0 +1,25 @@
+{
+    "name": "Lee Gardner",
+    "age": 34,
+    "address": {
+        "street": "James Mountains",
+        "city": "Williamstad",
+        "state": "Idaho",
+        "zip": "61907"
+    },
+    "contact": {
+        "phone": "001-750-868-3714",
+        "servicePhone": "800295348"
+    },
+    "birthday": "1991-10-08",
+    "ip": "126.191.187.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Five college chair. Ask yourself open else image computer.\nLife direction lead open everything.\nA education onto southern. Group my war shake. Know health single work board support carry.",
+        "bio": "Also sing every old.\nSome city program beautiful before hit certainly. Food last cold describe of. Five purpose if campaign."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
