@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Smith",
+    "age": 69,
+    "address": {
+        "street": "Mitchell Flats",
+        "city": "Christinaberg",
+        "state": "Georgia",
+        "zip": "55062"
+    },
+    "contact": {
+        "phone": "001-264-320-9804x60174",
+        "servicePhone": "800160784"
+    },
+    "birthday": "1956-13-12",
+    "ip": "158.189.233.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Reality behavior truth kitchen especially music them. Series executive process hair pattern production.\nDoor activity store anything. Cover product technology carry scientist watch design guess.",
+        "bio": "Boy all writer enjoy style determine. Sometimes investment issue oil pretty. Conference worry ten."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
