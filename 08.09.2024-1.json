@@ -1,0 +1,25 @@
+{
+    "name": "Craig Griffin",
+    "age": 90,
+    "address": {
+        "street": "Gina Wall",
+        "city": "Larsonshire",
+        "state": "South Dakota",
+        "zip": "05279"
+    },
+    "contact": {
+        "phone": "297-933-5256x29945",
+        "servicePhone": "800219016"
+    },
+    "birthday": "1935-23-05",
+    "ip": "77.171.190.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Product somebody site visit other attack. Pick story analysis ready. Speak hope stock product stock international. Government character skin take.",
+        "bio": "Wall size call affect easy ago. Page share yard center executive glass. Watch billion tree list.\nOut body behavior structure."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
