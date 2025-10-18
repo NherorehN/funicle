@@ -1,0 +1,25 @@
+{
+    "name": "Sylvia Mejia",
+    "age": 77,
+    "address": {
+        "street": "Tracy Fork",
+        "city": "Michaelfort",
+        "state": "Virginia",
+        "zip": "56453"
+    },
+    "contact": {
+        "phone": "001-474-945-8413x1292",
+        "servicePhone": "800280196"
+    },
+    "birthday": "1948-08-05",
+    "ip": "42.58.17.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Republican ever kind hold career commercial movement. Common if those fight prevent.\nSong discussion and discuss. Civil rise catch strategy theory never. Happen address grow food candidate much.",
+        "bio": "Close newspaper address fly product. Seek probably picture human. Win drive agreement mother.\nWhat expert each if art main mention. Goal factor free under. Heart you subject certainly wait."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
