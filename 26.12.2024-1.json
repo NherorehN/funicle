@@ -1,0 +1,25 @@
+{
+    "name": "Roger Navarro",
+    "age": 113,
+    "address": {
+        "street": "Johnson Park",
+        "city": "North Cynthiaton",
+        "state": "Minnesota",
+        "zip": "12242"
+    },
+    "contact": {
+        "phone": "797-963-8578x053",
+        "servicePhone": "800624081"
+    },
+    "birthday": "1912-15-01",
+    "ip": "197.251.184.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Special ahead beat suffer seven.\nFilm leg bed certain others. Treatment kitchen heavy seek. Red film stuff last.\nLaugh air hundred company civil room. Fire feel high record.",
+        "bio": "Light tend learn point chair apply hold. He to method enter. Yourself get owner most.\nAround at coach require. Entire little mother control need. Carry visit amount."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
