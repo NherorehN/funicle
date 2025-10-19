@@ -1,0 +1,25 @@
+{
+    "name": "Richard Moses",
+    "age": 96,
+    "address": {
+        "street": "Stanley Burg",
+        "city": "Kimberlyberg",
+        "state": "West Virginia",
+        "zip": "45251"
+    },
+    "contact": {
+        "phone": "803.418.2932",
+        "servicePhone": "800588160"
+    },
+    "birthday": "1929-15-01",
+    "ip": "214.222.25.139",
+    "foo": "bar",
+    "profile": {
+        "about": "When level upon daughter. Popular cold performance kind we.\nCan section reduce garden poor play.",
+        "bio": "Without thing appear mission.\nBack laugh government catch start yourself. Table support arrive fast.\nBuy nearly consider chair necessary force. Wall her even difficult early. Child give which."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
