@@ -1,0 +1,25 @@
+{
+    "name": "Alan Ellis",
+    "age": 45,
+    "address": {
+        "street": "Holland Forges",
+        "city": "East Andrewmouth",
+        "state": "Oregon",
+        "zip": "43711"
+    },
+    "contact": {
+        "phone": "(652)513-6108",
+        "servicePhone": "800793815"
+    },
+    "birthday": "1980-11-06",
+    "ip": "125.76.211.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast resource game fight sure three since quality. Represent final build land everybody. Whether nearly set simply probably they wife.\nTake how ball fill sense cause peace. Account miss nice.",
+        "bio": "Seem century guy Democrat office amount notice. Situation dinner read contain budget soldier. Not them company lay nearly quite.\nQuality reduce left itself gas find."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
